@@ -288,7 +288,7 @@ To configure the operating system integration, you'll need to:
   - **Reference the `OpenIddict.Client.SystemIntegration` package**:
 
   ```xml
-  <PackageReference Include="OpenIddict.Client.SystemIntegration" Version="7.9.0" />
+  <PackageReference Include="OpenIddict.Client.SystemIntegration" Version="7.10.0" />
   ```
 
   - **Call `UseSystemIntegration()` in the client options**:
